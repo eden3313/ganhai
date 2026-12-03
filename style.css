@@ -312,6 +312,10 @@ button { font-family: inherit; border: 0; cursor: pointer; }
 .gearlink { display: block; width: 100%; margin-top: 8px; height: 38px; border-radius: 19px; background: #fff0d6; color: #b86e00; font-size: 14px; font-weight: 800; }
 .toolcard .tic { font-size: 54px; text-align: center; margin: 6px 0 0; animation: cin 0.6s cubic-bezier(.2,1.5,.4,1) 0.1s backwards; }
 .toolcard h2 { text-align: center; }
+/* 图鉴详情：大插画 */
+.detail .art { width: 180px; height: 180px; margin: 6px auto 4px; border-radius: 16px; background: #efe4cf; }
+.detail .art img { width: 100%; height: 100%; display: block; }
+.detail .art.lock img { filter: brightness(0) opacity(0.35); }
 
 /* flex gap 降级 */
 .rec > * + * { margin-top: 4px; }
