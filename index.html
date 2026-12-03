@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>退潮了 · 赶海去</title>
+<meta name="description" content="3D 赶海小游戏：认洞选工具、翻石头、捞水洼，北海、惠州、青岛三片海。">
+<meta name="theme-color" content="#1b2226">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="退潮了">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<style>
+html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+/* 电脑打开时：居中成手机竖屏大小 */
+@media (min-width:700px) and (min-height:500px){
+  body{background:#11171a}
+  #app{left:50%;right:auto;width:min(430px,calc(100vh*0.5));transform:translateX(-50%);box-shadow:0 0 60px rgba(0,0,0,.6)}
+}
+</style>
+</head><body>
+<div id="app"></div>
+<script src="./game.js"></script>
+</body></html>
