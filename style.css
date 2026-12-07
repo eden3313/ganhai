@@ -251,16 +251,16 @@ button { font-family: inherit; border: 0; cursor: pointer; }
 .burst.r2 b, .burst.r3 b { font-size: 38px; }
 @keyframes bstamp { 0% { transform: scale(2.2); opacity: 0; } 18% { transform: scale(0.95); opacity: 1; } 28% { transform: scale(1.05); } 75% { transform: translateY(-8px); opacity: 1; } 100% { transform: translateY(-30px); opacity: 0; } }
 
-.qcard { position: absolute; z-index: 11; left: 12px; bottom: 96px; bottom: calc(var(--bot) + 84px); width: 250px; height: 96px; display: flex; align-items: center; background: linear-gradient(180deg, rgba(255,251,242,0.97), rgba(246,236,216,0.97)); border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,0.35), 0 0 0 3px rgba(255,255,255,0.6) inset; pointer-events: auto; animation: qin 0.35s cubic-bezier(.2,1.5,.4,1); overflow: hidden; transition: transform 0.25s, opacity 0.25s; }
-.qcard.out { transform: translateY(30px) scale(0.9); opacity: 0; }
-@keyframes qin { from { transform: translateY(60px) scale(0.6); opacity: 0; } }
-.qcard .qs { width: 104px; height: 96px; flex-shrink: 0; background: radial-gradient(circle at 50% 55%, #fff 0%, #efe2c8 75%); }
+.qcard { position: absolute; z-index: 11; left: 0; right: 0; margin: 0 auto; top: 106px; top: calc(var(--top) + 96px); width: 280px; display: flex; flex-direction: column; background: linear-gradient(180deg, rgba(255,251,242,0.97), rgba(246,236,216,0.97)); border-radius: 24px; box-shadow: 0 12px 34px rgba(0,0,0,0.38), 0 0 0 3px rgba(255,255,255,0.6) inset; pointer-events: auto; animation: qin 0.35s cubic-bezier(.2,1.5,.4,1); overflow: hidden; transition: transform 0.25s, opacity 0.25s; }
+.qcard.out { transform: translateY(-20px) scale(0.92); opacity: 0; }
+@keyframes qin { from { transform: translateY(-30px) scale(0.7); opacity: 0; } }
+.qcard .qs { width: 100%; height: 150px; flex-shrink: 0; background: radial-gradient(ellipse at 50% 58%, #fff 0%, #efe2c8 78%); }
 .qcard .qs canvas { width: 100%; height: 100%; display: block; }
-.qcard .qi { padding: 0 12px; }
-.qcard .qn { font-size: 20px; font-weight: 900; color: #2a2118; }
+.qcard .qi { display: flex; align-items: center; justify-content: space-between; padding: 8px 16px 12px; }
+.qcard .qn { font-size: 22px; font-weight: 900; color: #2a2118; }
 .qcard .qn small { font-size: 14px; color: #8a7a66; }
 .qcard .qw { font-size: 12px; color: #8a7a66; margin-top: 2px; }
-.qcard .qm { font-size: 24px; font-weight: 900; color: #e2572b; margin-top: 2px; }
+.qcard .qm { font-size: 26px; font-weight: 900; color: #e2572b; }
 
 .reveal { z-index: 22; position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; pointer-events: auto; overflow: hidden; color: #fff; padding: 0 18px; padding-top: calc(var(--top) + 8px); padding-bottom: calc(var(--bot) + 4px); animation: fadein 0.25s; }
 .reveal .rv-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 40%, #2a3f6a 0%, #121a33 45%, #070912 100%); z-index: -3; }
