@@ -385,3 +385,13 @@ button { font-family: inherit; border: 0; cursor: pointer; }
 .reveal .rv-stats > * + * { margin-left: 8px; }
 .nexttool > * + * { margin-left: 10px; }
 .judge .btns > * + * { margin-left: 10px; }
+
+.logo .edition{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.12em;margin-top:6px;opacity:.88}
+.tide-grip{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);z-index:3;padding:4px 10px;background:#12293480;border-radius:14px;color:#fff;font:500 11px system-ui;pointer-events:none;white-space:nowrap;transition:opacity .23s}
+.reveal .rv-stage,.card .stage{touch-action:none;cursor:grab}
+.reveal .rv-stage:active,.card .stage:active{cursor:grabbing}
+.reveal .rv-stage canvas{position:relative;filter:drop-shadow(0 12px 14px #071a2440)}
+.reveal .rv-bg{background:radial-gradient(ellipse at 45% 32%,#438c96 0%,#15435a 38%,#071d30 84%)}
+.reveal .rv-rays{opacity:.32}
+@media(max-height:720px){.reveal .rv-stage{height:34vh;min-height:165px}.logo .edition{margin-top:1px}}
+@media(prefers-reduced-motion:reduce){.reveal .rv-rays,.reveal .rv-stars,.reveal .rv-stage{animation:none}}
